@@ -1,0 +1,196 @@
+  body {
+    background: brown;
+  }
+  .book-card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s ease;
+  }
+  footer {
+    background: #343a40;
+    color: #fff;
+    padding: 20px 0;
+  }
+
+  /* Reset margin/padding dasar */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: gray;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #2a2a72 !important;
+}
+.navbar-brand i {
+  color: #ffdd59;
+}
+.nav-link {
+  color: #ffffff !important;
+}
+.nav-link:hover {
+  color: #ffdd59 !important;
+}
+
+/* Hero / Header */
+section.py-5.text-center.bg-white {
+  background-image: url('library-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+}
+
+/* Profil Card Overlay */
+.card.text-bg-dark .card-img-overlay {
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(4px);
+}
+
+/* Koleksi Buku */
+.book-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.book-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+}
+.book-card img {
+  height: 250px;
+  object-fit: cover;
+}
+
+/* Teks Kartu Buku */
+.book-card .card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2a2a72;
+}
+.book-card .card-text {
+  font-size: 0.9rem;
+}
+
+/* Tombol Unduh */
+.book-card .btn-primary {
+  background-color: #2a2a72;
+  border: none;
+}
+.book-card .btn-primary:hover {
+  background-color: #1f1f5a;
+}
+
+/* Bagian Judul Fiksi/Non-Fiksi */
+section.py-5.text-center h2 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #2a2a72;
+}
+
+/* Cards di Fiksi dan Non Fiksi */
+section.py-5.text-center .card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+section.py-5.text-center .card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Jam Buka / Table */
+table.table-bordered-dark {
+  background: #ffffff;
+}
+.table-dark th,
+.table-dark td {
+  color: #ffffff;
+}
+
+/* Section Kontak */
+#kontak {
+  background-color: #f9fafb;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* Judul Kontak */
+#kontak h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #212529;
+  margin-bottom: 30px;
+}
+
+/* Ikon pada judul */
+#kontak h2 i {
+  color: #0d6efd; /* biru */
+  margin-right: 8px;
+}
+
+/* Paragraf kontak */
+#kontak p {
+  font-size: 16px;
+  color: #444;
+  margin: 10px auto;
+  max-width: 600px;
+  padding: 10px 15px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efek hover */
+#kontak p:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  #kontak h2 {
+    font-size: 22px;
+  }
+
+  #kontak p {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+}
+
+
+/* Footer */
+footer {
+  padding: 20px 0;
+  background: #2a2a72;
+  color: black;
+  font-size: 0.9rem;
+}
+footer i {
+  color: #ff6b6b;
+}
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+.hero {
+  min-height: 75vh;
+  background-image: url('img.backgroud.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* efek parallax */
+  box-shadow: inset 0 0 0 1000px rgba(0,0,0,0.45); /* overlay gelap */
+}
+
+/* Text glow lembut */
+.hero h1,
+.hero p {
+  text-shadow: 0 2px 12px rgba(0,0,0,0.7);
+}
+
+/* Button hover */
+.hero .btn:hover {
+  transform: scale(1.05);
+}
